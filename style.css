@@ -45,3 +45,9 @@ body{background:#0b141a;color:#e9edef;height:100vh;overflow:hidden}
 .chat-head .back{display:block}
 .msg{max-width:85%}
 }
+@media(max-width:750px){
+.sidebar{width:100%;min-width:100%}
+.wa.show-chat .sidebar{display:none}
+.chat-head .back{display:block}
+.msg{max-width:85%}
+}
