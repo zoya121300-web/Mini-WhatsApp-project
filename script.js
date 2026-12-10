@@ -100,3 +100,11 @@ function editProfile(){ let n=prompt('Enter new name', user); if(n){ user=n; loc
 function makeCall(name){ alert('Calling ' + name + '... (Demo Call - Voice/Video Call UI)'); }
 function deleteChat(){ if(confirm('Delete this chat?')){ let name=chats[active].name; delete allMsgs[name]; chats.splice(active,1); if(active>=chats.length) active=0; save(); render(); } }
 render();
+@media(max-width:750px){
+.sidebar{width:100%;min-width:100%;display:flex}
+.chat-area{display:none}
+.wa.show-chat .sidebar{display:none}
+.wa.show-chat .chat-area{display:flex}
+.chat-head .back{display:block}
+.msg{max-width:85%}
+}
